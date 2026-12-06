@@ -1,0 +1,16 @@
+{
+  "name": "Mes 5 applis",
+  "short_name": "5 applis",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0b1226",
+  "icons": [
+    {
+      "src": "icon-5.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
