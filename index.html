@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fusion 5 - M/V BALTIC TRADER</title>
+<title>Fusion 6 - M/V BALTIC TRADER</title>
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#0f172a">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Fusion 5">
+<meta name="apple-mobile-web-app-title" content="Fusion 6">
 <style>
 *{box-sizing:border-box} body{margin:0;font-family:system-ui,Arial,sans-serif;background:#0f172a;color:#e2e8f0}
 body.light{background:#f1f5f9;color:#0f172a}
@@ -53,8 +53,8 @@ body.plein-ecran #btnRetour{display:flex;align-items:center;justify-content:cent
 <div id="app">
 <button id="btnRetour" title="Retour Fusion" aria-label="Retour Fusion" onclick="quitterPleinEcran()">←</button>
 <header>
-<div class="head-left"><img class="logo" src="icon.png" alt="Fusion 5"><div><h1>Fusion 5 — <span id="navire" contenteditable="true">M/V BALTIC TRADER</span></h1><div class="date-heure" id="horloge"></div><div class="sub">Dossier fusion/ à côté de releve/ stock/ maintenance/ PMS/ sonde/</div></div></div>
-<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn-icone" title="Recharger dur (vider cache)" aria-label="Recharger dur" onclick="rechargerDur()">🔄</button><button class="btn-icone" title="Paramètre — changer le code" aria-label="Paramètre" onclick="changerCode()">⚙️</button><button class="btn-icone" title="Plein écran dans la fusion" aria-label="Plein écran" onclick="ouvrirPleinEcran()">⛶</button><button class="btn-icone" title="Ouvrir l'appli seule (hors fusion)" aria-label="Ouvrir seule" onclick="ouvrirSeule()">↗</button><button onclick="toggleTheme()">🌗 Thème</button><button onclick="quitter()">Quitter</button></div>
+<div class="head-left"><img class="logo" src="icon.png" alt="Fusion 6"><div><h1>Fusion 6 — <span id="navire" contenteditable="true">M/V BALTIC TRADER</span></h1><div class="date-heure" id="horloge"></div><div class="sub">Dossier fusion/ à côté de releve/ stock/ maintenance/ PMS/ sonde/ journal/</div></div></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn-icone" title="Recharger dur (vider cache)" aria-label="Recharger dur" onclick="rechargerDur()">🔄</button><button class="btn-icone" title="Paramètre — changer le code" aria-label="Paramètre" onclick="changerCode()">⚙</button><button class="btn-icone" title="Plein écran dans la fusion" aria-label="Plein écran" onclick="ouvrirPleinEcran()">⛶</button><button class="btn-icone" title="Ouvrir l'appli seule (hors fusion)" aria-label="Ouvrir seule" onclick="ouvrirSeule()">↗</button><button onclick="toggleTheme()">🌗 Thème</button><button onclick="quitter()">Quitter</button></div>
 </header>
 <nav id="menu"></nav>
 <div class="tools">
@@ -90,8 +90,9 @@ const APPLIS=[
  {nom:"📋 Relevé des paramètres", url:"../releve"},
  {nom:"📦 Gestion de stock", url:"../stock"},
  {nom:"🔧 Maintenance", url:"../maintenance"},
- {nom:"🗓️ PMS", url:"../PMS"},
+ {nom:"🗓 PMS", url:"../PMS"},
  {nom:"⛽ SONDE GASOIL", url:"../sonde"},
+ {nom:"📓 Journal des travaux journaliers", url:"../journal"},
 ];
 let active=null;
 function entrer(){
