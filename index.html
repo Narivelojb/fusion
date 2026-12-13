@@ -53,7 +53,7 @@ body.plein-ecran #btnRetour{display:flex;align-items:center;justify-content:cent
 <div id="app">
 <button id="btnRetour" title="Retour Fusion" aria-label="Retour Fusion" onclick="quitterPleinEcran()">←</button>
 <header>
-<div class="head-left"><img class="logo" src="icon.png" alt="Fusion 6"><div><h1>Fusion 6 — <span id="navire" contenteditable="true">M/V BALTIC TRADER</span></h1><div class="date-heure" id="horloge"></div><div class="sub">Dossier fusion/ à côté de releve/ stock/ maintenance/ PMS/ sonde/ journal/</div></div></div>
+<div class="head-left"><img class="logo" src="icon.png" alt="Fusion 6"><div><h1>Fusion 6 — <span id="navire" contenteditable="true">M/V BALTIC TRADER</span></h1><div class="date-heure" id="horloge"></div><div class="sub">Dossier fusion/ à côté de releve/ stock/ maintenance/ PMS/ sonde/ travaux/</div></div></div>
 <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><button class="btn-icone" title="Recharger dur (vider cache)" aria-label="Recharger dur" onclick="rechargerDur()">🔄</button><button class="btn-icone" title="Paramètre — changer le code" aria-label="Paramètre" onclick="changerCode()">⚙</button><button class="btn-icone" title="Plein écran dans la fusion" aria-label="Plein écran" onclick="ouvrirPleinEcran()">⛶</button><button class="btn-icone" title="Ouvrir l'appli seule (hors fusion)" aria-label="Ouvrir seule" onclick="ouvrirSeule()">↗</button><button onclick="toggleTheme()">🌗 Thème</button><button onclick="quitter()">Quitter</button></div>
 </header>
 <nav id="menu"></nav>
@@ -92,7 +92,7 @@ const APPLIS=[
  {nom:"🔧 Maintenance", url:"../maintenance"},
  {nom:"🗓 PMS", url:"../PMS"},
  {nom:"⛽ SONDE GASOIL", url:"../sonde"},
- {nom:"📓 Journal des travaux journaliers", url:"../journal"},
+ {nom:"📓 Journal des travaux journaliers", url:"../travaux"},
 ];
 let active=null;
 function entrer(){
