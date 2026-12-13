@@ -110,6 +110,7 @@ function construireMenu(){
 }
 function ouvrir(i,btn){
  active=APPLIS[i];
+ if(active.url.indexOf('journal')!==-1){ active.url='../journal/?v='+Date.now(); }
  document.querySelectorAll('#menu button').forEach(x=>x.classList.remove('active'));
  if(btn) btn.classList.add('active');
  document.getElementById('accueil').style.display='none';
@@ -121,7 +122,7 @@ function ouvrir(i,btn){
 function rechargerDur(){
  if(!active){ alert("Choisis d'abord une appli"); return; }
  const f=document.getElementById('vue');
- f.src = active.url + "?v=" + Date.now() + "&force=1";
+ f.src = active.url.split("?")[0] + "?v=" + Date.now() + "&force=1";
  document.getElementById('etat').textContent="Rechargement dur : "+active.nom+" — nouvelle version forcée";
 }
 function ouvrirPleinEcran(){
